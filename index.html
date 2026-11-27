@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Katha Studio — Hindi &amp; English Audiobook Maker</title>
+    <meta
+      name="description"
+      content="Create lifelike Hindi and English audiobooks from scripts, PDF, or DOCX files with story-aware emotion, downloadable MP3 parts, bookmarks, and custom playback speed."
+    />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F8FA" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B0D12" />
+    <meta property="og:site_name" content="Katha Studio" />
+    <meta property="og:title" content="Katha Studio — Hindi &amp; English Audiobook Maker" />
+    <meta
+      property="og:description"
+      content="Create lifelike Hindi and English audiobooks from scripts, PDF, or DOCX files with story-aware emotion, downloadable MP3 parts, bookmarks, and custom playback speed."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Katha Studio — Hindi &amp; English Audiobook Maker" />
+    <meta
+      name="twitter:description"
+      content="Create lifelike Hindi and English audiobooks from scripts, PDF, or DOCX files with story-aware emotion, downloadable MP3 parts, bookmarks, and custom playback speed."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D4ED8'/%3E%3Cpath d='M9 10.5C9 9.67 9.67 9 10.5 9H15v14h-4.5C9.67 23 9 22.33 9 21.5v-11z' fill='white' fill-opacity='0.95'/%3E%3Cpath d='M18.5 11.5v9M21.5 13.5v5M24.5 15v2' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Katha Studio",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "inLanguage": ["en", "hi"],
+        "description": "Story-aware Hindi and English audiobook studio with PDF/DOCX import, downloadable part-wise MP3 & ZIP mastering, bookmarks, resume playback, and custom speed controls.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('katha_studio_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F7F8FA] text-[#111318] dark:bg-[#0B0D12] dark:text-[#F3F5F8] antialiased selection:bg-[#1D4ED8]/20 selection:text-[#111318] dark:selection:bg-[#3B82F6]/30 dark:selection:text-[#F3F5F8]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
